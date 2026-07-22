@@ -10,6 +10,7 @@ platforms = ["linux-64"]
 
 [activation]
 scripts = ["scripts/set_ros_env.sh"]
+env = { ROS_DOMAIN_ID = "3" }
 
 [dependencies]
 python = "*"
